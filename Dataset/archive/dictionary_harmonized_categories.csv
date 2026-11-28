@@ -1,0 +1,753 @@
+"","variable_codename_use","variable_description_use","harmonized_categories","harmonized_categories_description","in_dataset","corrected_codename_2day_separate"
+"1","DMDBORN4","In what country {were you/was SP} born?","1","Born in 50 US states or Washington, DC","Demographics",NA
+"2","DMDBORN4","In what country {were you/was SP} born?","2","Others","Demographics",NA
+"3","DMDBORN4","In what country {were you/was SP} born?","77","Refused","Demographics",NA
+"4","DMDBORN4","In what country {were you/was SP} born?","99","Don't Know","Demographics",NA
+"5","DMDEDUC2","Education level - Adults 20+","1","Less Than 9th Grade","Demographics",NA
+"6","DMDEDUC2","Education level - Adults 20+","2","9-11th Grade (Includes 12th grade with no diploma)","Demographics",NA
+"7","DMDEDUC2","Education level - Adults 20+","3","High School Grad/GED or Equivalent","Demographics",NA
+"8","DMDEDUC2","Education level - Adults 20+","4","Some College or AA degree","Demographics",NA
+"9","DMDEDUC2","Education level - Adults 20+","5","College Graduate or above","Demographics",NA
+"10","DMDEDUC2","Education level - Adults 20+","7","Refused","Demographics",NA
+"11","DMDEDUC2","Education level - Adults 20+","9","Don't know","Demographics",NA
+"12","DMDEDUC3","Education level - Children/Youth 6-19","0","Never Attended / Kindergarten Only","Demographics",NA
+"13","DMDEDUC3","Education level - Children/Youth 6-19","1","1st Grade","Demographics",NA
+"14","DMDEDUC3","Education level - Children/Youth 6-19","2","2nd Grade","Demographics",NA
+"15","DMDEDUC3","Education level - Children/Youth 6-19","3","3rd Grade","Demographics",NA
+"16","DMDEDUC3","Education level - Children/Youth 6-19","4","4th Grade","Demographics",NA
+"17","DMDEDUC3","Education level - Children/Youth 6-19","5","5th Grade","Demographics",NA
+"18","DMDEDUC3","Education level - Children/Youth 6-19","6","6th Grade","Demographics",NA
+"19","DMDEDUC3","Education level - Children/Youth 6-19","7","7th Grade","Demographics",NA
+"20","DMDEDUC3","Education level - Children/Youth 6-19","8","8th Grade","Demographics",NA
+"21","DMDEDUC3","Education level - Children/Youth 6-19","9","9th Grade","Demographics",NA
+"22","DMDEDUC3","Education level - Children/Youth 6-19","10","10th Grade","Demographics",NA
+"23","DMDEDUC3","Education level - Children/Youth 6-19","11","11th Grade","Demographics",NA
+"24","DMDEDUC3","Education level - Children/Youth 6-19","12","12th Grade, No Diploma","Demographics",NA
+"25","DMDEDUC3","Education level - Children/Youth 6-19","13","High School Graduate","Demographics",NA
+"26","DMDEDUC3","Education level - Children/Youth 6-19","14","GED or Equivalent","Demographics",NA
+"27","DMDEDUC3","Education level - Children/Youth 6-19","15","More than high school","Demographics",NA
+"28","DMDEDUC3","Education level - Children/Youth 6-19","55","Less Than 5th Grade","Demographics",NA
+"29","DMDEDUC3","Education level - Children/Youth 6-19","66","Less Than 9th Grade","Demographics",NA
+"30","DMDEDUC3","Education level - Children/Youth 6-19","77","Refused","Demographics",NA
+"31","DMDEDUC3","Education level - Children/Youth 6-19","99","Don't know","Demographics",NA
+"32","DMDFMSIZ","Total number of people in the Family","1","1","Demographics",NA
+"33","DMDFMSIZ","Total number of people in the Family","2","2","Demographics",NA
+"34","DMDFMSIZ","Total number of people in the Family","3","3","Demographics",NA
+"35","DMDFMSIZ","Total number of people in the Family","4","4","Demographics",NA
+"36","DMDFMSIZ","Total number of people in the Family","5","5","Demographics",NA
+"37","DMDFMSIZ","Total number of people in the Family","6","6","Demographics",NA
+"38","DMDFMSIZ","Total number of people in the Family","7","7 or more people in the Family","Demographics",NA
+"39","DMDHHSIZ","Total number of people in the Household","1","1","Demographics",NA
+"40","DMDHHSIZ","Total number of people in the Household","2","2","Demographics",NA
+"41","DMDHHSIZ","Total number of people in the Household","3","3","Demographics",NA
+"42","DMDHHSIZ","Total number of people in the Household","4","4","Demographics",NA
+"43","DMDHHSIZ","Total number of people in the Household","5","5","Demographics",NA
+"44","DMDHHSIZ","Total number of people in the Household","6","6","Demographics",NA
+"45","DMDHHSIZ","Total number of people in the Household","7","7 or more people in the Household","Demographics",NA
+"46","DMDHRAGE","Age in years of the household reference person at the time of HH screening.","1","<20 years","Demographics",NA
+"47","DMDHRAGE","Age in years of the household reference person at the time of HH screening.","2","20-39 years","Demographics",NA
+"48","DMDHRAGE","Age in years of the household reference person at the time of HH screening.","3","40-59 years","Demographics",NA
+"49","DMDHRAGE","Age in years of the household reference person at the time of HH screening.","4","60+ years","Demographics",NA
+"50","DMDYRSUS","Length of time the participant has been in the US.","1","Less than 1 year","Demographics",NA
+"51","DMDYRSUS","Length of time the participant has been in the US.","2","1 yr., less than 5 yrs.","Demographics",NA
+"52","DMDYRSUS","Length of time the participant has been in the US.","3","5 yrs., less than 10 yrs.","Demographics",NA
+"53","DMDYRSUS","Length of time the participant has been in the US.","4","10 yrs., less than 15 yrs.","Demographics",NA
+"54","DMDHRBR4","HH reference person's country of birth","1","Born in 50 US states or Washington, DC","Demographics",NA
+"55","DMDHRBR4","HH reference person's country of birth","2","Others","Demographics",NA
+"56","DMDHRBR4","HH reference person's country of birth","77","Refused","Demographics",NA
+"57","DMDHRBR4","HH reference person's country of birth","99","Don't Know","Demographics",NA
+"58","DMDHREDU","HH reference person's education level","1","Less than high school degree","Demographics",NA
+"59","DMDHREDU","HH reference person's education level","2","High school grad/GED or some college/AA degree","Demographics",NA
+"60","DMDHREDU","HH reference person's education level","3","College graduate or above","Demographics",NA
+"61","DMDHREDU","HH reference person's education level","7","Refused","Demographics",NA
+"62","DMDHREDU","HH reference person's education level","9","Don't know","Demographics",NA
+"63","DMDHREDU","HH reference person's education level","9","Don't Know","Demographics",NA
+"64","DMDHREDU","HH reference person's education level","3","High school grad/GED or some college/AA degree","Demographics",NA
+"65","DMDHRGND","Gender of the household reference person","1","Male","Demographics",NA
+"66","DMDHRGND","Gender of the household reference person","2","Female","Demographics",NA
+"67","DMDHRMAR","Marital Status of household reference person","1","Married/Living with partner","Demographics",NA
+"68","DMDHRMAR","Marital Status of household reference person","2","Widowed/Divorced/Separated","Demographics",NA
+"69","DMDHRMAR","Marital Status of household reference person","3","Never Married","Demographics",NA
+"70","DMDHRMAR","Marital Status of household reference person","77","Refused","Demographics",NA
+"71","DMDHRMAR","Marital Status of household reference person","99","Don't Know","Demographics",NA
+"72","DMDHSEDU","HH reference person's spouse's education level","1","Less than high school degree","Demographics",NA
+"73","DMDHSEDU","HH reference person's spouse's education level","2","High school grad/GED or some college/AA degree","Demographics",NA
+"74","DMDHSEDU","HH reference person's spouse's education level","3","College graduate or above","Demographics",NA
+"75","DMDHSEDU","HH reference person's spouse's education level","7","Refused","Demographics",NA
+"76","DMDHSEDU","HH reference person's spouse's education level","9","Don't Know","Demographics",NA
+"77","DMDMARTL","Marital status","1","Married","Demographics",NA
+"78","DMDMARTL","Marital status","2","Widowed","Demographics",NA
+"79","DMDMARTL","Marital status","3","Divorced","Demographics",NA
+"80","DMDMARTL","Marital status","4","Separated","Demographics",NA
+"81","DMDMARTL","Marital status","5","Never married","Demographics",NA
+"82","DMDMARTL","Marital status","6","Living with partner","Demographics",NA
+"83","DMDMARTL","Marital status","77","Refused","Demographics",NA
+"84","DMDMARTL","Marital status","99","Don't know","Demographics",NA
+"85","DMDYRSUS","Length of time the participant has been in the US.","5","15 yrs., less than 20 yrs.","Demographics",NA
+"86","DMDYRSUS","Length of time the participant has been in the US.","6","20 yrs., less than 30 yrs.","Demographics",NA
+"87","DMDYRSUS","Length of time the participant has been in the US.","7","30 yrs., less than 40 yrs.","Demographics",NA
+"88","DMDYRSUS","Length of time the participant has been in the US.","8","40 yrs., less than 50 yrs.","Demographics",NA
+"89","DMDYRSUS","Length of time the participant has been in the US.","9","50 years or more","Demographics",NA
+"90","DMDYRSUS","Length of time the participant has been in the US.","77","Refused","Demographics",NA
+"91","DMDYRSUS","Length of time the participant has been in the US.","99","Don't know","Demographics",NA
+"92","FIALANG","Language of the Family Interview Instrument","1","English","Demographics",NA
+"93","FIALANG","Language of the Family Interview Instrument","2","Spanish","Demographics",NA
+"94","FIALANG","Language of the Family Interview Instrument","3","Other","Demographics",NA
+"95","INDFMIN2","Total family income (reported as a range value in dollars)","1","$ 0 to $ 4,999","Demographics",NA
+"96","INDFMIN2","Total family income (reported as a range value in dollars)","2","$ 5,000 to $ 9,999","Demographics",NA
+"97","INDFMIN2","Total family income (reported as a range value in dollars)","3","$10,000 to $14,999","Demographics",NA
+"98","INDFMIN2","Total family income (reported as a range value in dollars)","4","$15,000 to $19,999","Demographics",NA
+"99","INDFMIN2","Total family income (reported as a range value in dollars)","5","$20,000 to $24,999","Demographics",NA
+"100","INDFMIN2","Total family income (reported as a range value in dollars)","6","$25,000 to $34,999","Demographics",NA
+"101","INDFMIN2","Total family income (reported as a range value in dollars)","7","$35,000 to $44,999","Demographics",NA
+"102","INDFMIN2","Total family income (reported as a range value in dollars)","8","$45,000 to $54,999","Demographics",NA
+"103","INDFMIN2","Total family income (reported as a range value in dollars)","16","$50,000 and over","Demographics",NA
+"104","INDFMIN2","Total family income (reported as a range value in dollars)","99","Don't know","Demographics",NA
+"105","INDFMIN2","Total family income (reported as a range value in dollars)","9","$55,000 to $64,999","Demographics",NA
+"106","INDFMIN2","Total family income (reported as a range value in dollars)","10","$65,000 to $74,999","Demographics",NA
+"107","INDFMIN2","Total family income (reported as a range value in dollars)","12","$20,000 and Over","Demographics",NA
+"108","INDFMIN2","Total family income (reported as a range value in dollars)","13","Under $20,000","Demographics",NA
+"109","INDFMIN2","Total family income (reported as a range value in dollars)","14","$75,000 to $99,999","Demographics",NA
+"110","INDFMIN2","Total family income (reported as a range value in dollars)","15","$100,000 and Over","Demographics",NA
+"111","INDFMIN2","Total family income (reported as a range value in dollars)","77","Refused","Demographics",NA
+"112","INDFMIN2","Total family income (reported as a range value in dollars)","11","$75,000 and Over","Demographics",NA
+"113","RIDRETH1","Recode of reported race and Hispanic origin information","1","Mexican American","Demographics",NA
+"114","RIDRETH1","Recode of reported race and Hispanic origin information","3","Non-Hispanic White","Demographics",NA
+"115","RIDRETH1","Recode of reported race and Hispanic origin information","4","Non-Hispanic Black","Demographics",NA
+"116","RIDRETH1","Recode of reported race and Hispanic origin information","5","Other Race - Including Multi-Racial","Demographics",NA
+"117","RIDRETH1","Recode of reported race and Hispanic origin information","2","Other Hispanic","Demographics",NA
+"118","RIDSTATR","Interview and Examination Status of the Sample Person.","1","Interviewed Only","Demographics",NA
+"119","RIDSTATR","Interview and Examination Status of the Sample Person.","2","Both Interviewed and MEC examined","Demographics",NA
+"120","MCD180B","Age when told you had congestive heart failure","16","16 years or younger","Questionnaire",NA
+"121","MCD180B","Age when told you had congestive heart failure","17-84","17-84 years old","Questionnaire",NA
+"122","MCD180B","Age when told you had congestive heart failure","85","85 years or older","Questionnaire",NA
+"123","MCD180B","Age when told you had congestive heart failure","99999","Don't know","Questionnaire",NA
+"124","MCD180B","Age when told you had congestive heart failure","77777","Refused","Questionnaire",NA
+"125","MCD180B","Age when told you had congestive heart failure","17-89","17-89 years old","Questionnaire",NA
+"126","MCD180B","Age when told you had congestive heart failure","90","90 + years","Questionnaire",NA
+"127","MCD180B","Age when told you had congestive heart failure","17-79","17-79 years old","Questionnaire",NA
+"128","MCD180B","Age when told you had congestive heart failure","18-79","18-79 years old","Questionnaire",NA
+"129","MCD180B","Age when told you had congestive heart failure","80","80 years or older","Questionnaire",NA
+"130","MCD180C","Age when told had coronary heart disease","16","16 years or younger","Questionnaire",NA
+"131","MCD180C","Age when told had coronary heart disease","17-79","17-79 years old","Questionnaire",NA
+"132","MCD180C","Age when told had coronary heart disease","17-84","17-84 years old","Questionnaire",NA
+"133","MCD180C","Age when told had coronary heart disease","20-79","20-79 years old","Questionnaire",NA
+"134","MCD180C","Age when told had coronary heart disease","80","80 years or older","Questionnaire",NA
+"135","MCD180C","Age when told had coronary heart disease","85","85 years or older","Questionnaire",NA
+"136","MCD180C","Age when told had coronary heart disease","99999","Don't know","Questionnaire",NA
+"137","MCD180C","Age when told had coronary heart disease","77777","Refused","Questionnaire",NA
+"138","MCD180D","Age when told you had angina pectoris","16","16 years or younger","Questionnaire",NA
+"139","MCD180D","Age when told you had angina pectoris","17-84","17-84 years old","Questionnaire",NA
+"140","MCD180D","Age when told you had angina pectoris","85","85 years or older","Questionnaire",NA
+"141","MCD180D","Age when told you had angina pectoris","99999","Don't know","Questionnaire",NA
+"142","MCD180D","Age when told you had angina pectoris","77777","Refused","Questionnaire",NA
+"143","MCD180D","Age when told you had angina pectoris","17-79","17-79 years old","Questionnaire",NA
+"144","MCD180D","Age when told you had angina pectoris","20-79","20-79 years old","Questionnaire",NA
+"145","MCD180D","Age when told you had angina pectoris","80","80 years or older","Questionnaire",NA
+"146","MCD180E","Age when told you had heart attack","16","16 years or younger","Questionnaire",NA
+"147","MCD180E","Age when told you had heart attack","17-79","17-79 years old","Questionnaire",NA
+"148","MCD180E","Age when told you had heart attack","17-84","17-84 years old","Questionnaire",NA
+"149","MCD180E","Age when told you had heart attack","17-88","17-88 years old","Questionnaire",NA
+"150","MCD180E","Age when told you had heart attack","19-79","19-79 years old","Questionnaire",NA
+"151","MCD180E","Age when told you had heart attack","80","80 years or older","Questionnaire",NA
+"152","MCD180E","Age when told you had heart attack","85","85 years or older","Questionnaire",NA
+"153","MCD180E","Age when told you had heart attack","90","90 + years","Questionnaire",NA
+"154","MCD180E","Age when told you had heart attack","99999","Don't know","Questionnaire",NA
+"155","MCD180E","Age when told you had heart attack","77777","Refused","Questionnaire",NA
+"156","MCD180F","Age when told you had a stroke","16","16 years or younger","Questionnaire",NA
+"157","MCD180F","Age when told you had a stroke","17-79","17-79 years old","Questionnaire",NA
+"158","MCD180F","Age when told you had a stroke","17-84","17-84 years old","Questionnaire",NA
+"159","MCD180F","Age when told you had a stroke","17-89","17-89 years old","Questionnaire",NA
+"160","MCD180F","Age when told you had a stroke","80","80 years or older","Questionnaire",NA
+"161","MCD180F","Age when told you had a stroke","85","85 years or older","Questionnaire",NA
+"162","MCD180F","Age when told you had a stroke","90","90 + years","Questionnaire",NA
+"163","MCD180F","Age when told you had a stroke","99999","Don't know","Questionnaire",NA
+"164","MCD180F","Age when told you had a stroke","77777","Refused","Questionnaire",NA
+"165","MCD180G","Age when told you had emphysema","16","16 years or younger","Questionnaire",NA
+"166","MCD180G","Age when told you had emphysema","17-79","17-79 years old","Questionnaire",NA
+"167","MCD180G","Age when told you had emphysema","17-84","17-84 years old","Questionnaire",NA
+"168","MCD180G","Age when told you had emphysema","17-89","17-89 years old","Questionnaire",NA
+"169","MCD180G","Age when told you had emphysema","80","80 years or older","Questionnaire",NA
+"170","MCD180G","Age when told you had emphysema","85","85 years or older","Questionnaire",NA
+"171","MCD180G","Age when told you had emphysema","90","90 + years","Questionnaire",NA
+"172","MCD180G","Age when told you had emphysema","99999","Don't know","Questionnaire",NA
+"173","MCD180G","Age when told you had emphysema","77777","Refused","Questionnaire",NA
+"174","MCD180K","Age when told you had chronic bronchitis","16","16 years or younger","Questionnaire",NA
+"175","MCD180K","Age when told you had chronic bronchitis","17-79","17-79 years old","Questionnaire",NA
+"176","MCD180K","Age when told you had chronic bronchitis","17-83","17-83 years old","Questionnaire",NA
+"177","MCD180K","Age when told you had chronic bronchitis","17-89","17-89 years old","Questionnaire",NA
+"178","MCD180K","Age when told you had chronic bronchitis","80","80 years or older","Questionnaire",NA
+"179","MCD180K","Age when told you had chronic bronchitis","85","85 years or older","Questionnaire",NA
+"180","MCD180K","Age when told you had chronic bronchitis","90","90 + years","Questionnaire",NA
+"181","MCD180K","Age when told you had chronic bronchitis","99999","Don't know","Questionnaire",NA
+"182","MCD180K","Age when told you had chronic bronchitis","77777","Refused","Questionnaire",NA
+"183","MCD180L","Age when told you had a liver condition","16","16 years or younger","Questionnaire",NA
+"184","MCD180L","Age when told you had a liver condition","17-78","17-78 years old","Questionnaire",NA
+"185","MCD180L","Age when told you had a liver condition","17-79","17-79 years old","Questionnaire",NA
+"186","MCD180L","Age when told you had a liver condition","17-83","17-83 years old","Questionnaire",NA
+"187","MCD180L","Age when told you had a liver condition","80","80 years or older","Questionnaire",NA
+"188","MCD180L","Age when told you had a liver condition","85","85 years or older","Questionnaire",NA
+"189","MCD180L","Age when told you had a liver condition","99999","Don't know","Questionnaire",NA
+"190","MCD180L","Age when told you had a liver condition","77777","Refused","Questionnaire",NA
+"191","MCQ180H","Age when told you had a goiter","16","16 years or younger","Questionnaire",NA
+"192","MCQ180H","Age when told you had a goiter","17-84","17-84 years old","Questionnaire",NA
+"193","MCQ180H","Age when told you had a goiter","90","90 + years","Questionnaire",NA
+"194","MCQ180H","Age when told you had a goiter","99999","Don't know","Questionnaire",NA
+"195","MCD180M","Age when told you had thyroid problem","17-89","17-89 years old","Questionnaire",NA
+"196","MCD180M","Age when told you had thyroid problem","16","16 years or younger","Questionnaire",NA
+"197","MCD180M","Age when told you had thyroid problem","99999","Don't know","Questionnaire",NA
+"198","MCD180M","Age when told you had thyroid problem","17-84","17-84 years old","Questionnaire",NA
+"199","MCD180M","Age when told you had thyroid problem","80","80 years or older","Questionnaire",NA
+"200","MCD180M","Age when told you had thyroid problem","85","85 years or older","Questionnaire",NA
+"201","MCD180M","Age when told you had thyroid problem","77777","Refused","Questionnaire",NA
+"202","MCD180M","Age when told you had thyroid problem","17-79","17-79 years old","Questionnaire",NA
+"203","MCD180N","Age when told you had gout","16","16 years or younger","Questionnaire",NA
+"204","MCD180N","Age when told you had gout","17-79","17-79 years old","Questionnaire",NA
+"205","MCD180N","Age when told you had gout","17-86","17-86 years old","Questionnaire",NA
+"206","MCD180N","Age when told you had gout","80","80 years or older","Questionnaire",NA
+"207","MCD180N","Age when told you had gout","99999","Don't know","Questionnaire",NA
+"208","MCD180N","Age when told you had gout","77777","Refused","Questionnaire",NA
+"209","MCQ025","Age when first had asthma","1-19","1-19 years old","Questionnaire",NA
+"210","MCQ025","Age when first had asthma","1-79","1-79 years old","Questionnaire",NA
+"211","MCQ025","Age when first had asthma","1-84","1-84 years old","Questionnaire",NA
+"212","MCQ025","Age when first had asthma","1-88","1-88 years old","Questionnaire",NA
+"213","MCQ025","Age when first had asthma","80","80 years or older","Questionnaire",NA
+"214","MCQ025","Age when first had asthma","85","85 years or older","Questionnaire",NA
+"215","MCQ025","Age when first had asthma","99999","Don't know","Questionnaire",NA
+"216","MCQ025","Age when first had asthma","1","Less than 1 year","Questionnaire",NA
+"217","MCQ025","Age when first had asthma","77777","Refused","Questionnaire",NA
+"218","MCD180A","Age when told you had arthritis","16","16 years or younger","Questionnaire",NA
+"219","MCD180A","Age when told you had arthritis","17-89","17-89 years old","Questionnaire",NA
+"220","MCD180A","Age when told you had arthritis","90","90 + years","Questionnaire",NA
+"221","MCD180A","Age when told you had arthritis","99999","Don't know","Questionnaire",NA
+"222","MCD180A","Age when told you had arthritis","17-79","17-79 years old","Questionnaire",NA
+"223","MCD180A","Age when told you had arthritis","80","80 years or older","Questionnaire",NA
+"224","MCD180A","Age when told you had arthritis","77777","Refused","Questionnaire",NA
+"225","MCD180A","Age when told you had arthritis","17-84","17-84 years old","Questionnaire",NA
+"226","MCD180A","Age when told you had arthritis","85","85 years or older","Questionnaire",NA
+"227","MCQ180H","Age when told you had a goiter","17-72","17-72 years old","Questionnaire",NA
+"228","MCQ180H","Age when told you had a goiter","85","85 years or older","Questionnaire",NA
+"229","MCQ180H","Age when told you had a goiter","77777","Refused","Questionnaire",NA
+"230","MCQ195","Which type of arthritis was it","9","Don't know","Questionnaire",NA
+"231","MCQ195","Which type of arthritis was it","2","Osteoarthritis or degenerative arthritis","Questionnaire",NA
+"232","MCQ195","Which type of arthritis was it","4","Other","Questionnaire",NA
+"233","MCQ195","Which type of arthritis was it","3","Psoriatic arthritis","Questionnaire",NA
+"234","MCQ195","Which type of arthritis was it","7","Refused","Questionnaire",NA
+"235","MCQ195","Which type of arthritis was it","1","Rheumatoid arthritis","Questionnaire",NA
+"236","MCQ240A","Age when bladder cancer first diagnosed","38-79","38-79 years old","Questionnaire",NA
+"237","MCQ240A","Age when bladder cancer first diagnosed","80","80 years or older","Questionnaire",NA
+"238","MCQ240A","Age when bladder cancer first diagnosed","17-78","17-78 years old","Questionnaire",NA
+"239","MCQ240A","Age when bladder cancer first diagnosed","17-83","17-83 years old","Questionnaire",NA
+"240","MCQ240A","Age when bladder cancer first diagnosed","16","16 years or younger","Questionnaire",NA
+"241","MCQ240A","Age when bladder cancer first diagnosed","85","85 years or older","Questionnaire",NA
+"242","MCQ240A","Age when bladder cancer first diagnosed","99999","Don't know","Questionnaire",NA
+"243","MCQ240A","Age when bladder cancer first diagnosed","77777","Refused","Questionnaire",NA
+"244","MCQ240B","Age when blood cancer was first diagnosed","67","67 years old","Questionnaire",NA
+"245","MCQ240B","Age when blood cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"246","MCQ240B","Age when blood cancer was first diagnosed","17-66","17-66 years old","Questionnaire",NA
+"247","MCQ240B","Age when blood cancer was first diagnosed","17-70","17-70 years old","Questionnaire",NA
+"248","MCQ240B","Age when blood cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"249","MCQ240B","Age when blood cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"250","MCQ240B","Age when blood cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"251","MCQ240B","Age when blood cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"252","MCQ240C","Age when bone cancer was first diagnosed","17-77","17-77 years old","Questionnaire",NA
+"253","MCQ240C","Age when bone cancer was first diagnosed","17-84","17-84 years old","Questionnaire",NA
+"254","MCQ240C","Age when bone cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"255","MCQ240C","Age when bone cancer was first diagnosed","55-76","55-76 years old","Questionnaire",NA
+"256","MCQ240C","Age when bone cancer was first diagnosed","36-77","36-77 years old","Questionnaire",NA
+"257","MCQ240C","Age when bone cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"258","MCQ240C","Age when bone cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"259","MCQ240C","Age when bone cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"260","MCQ240C","Age when bone cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"261","MCQ240CC","Age when uterine cancer was first diagnosed","21-68","21-68 years old","Questionnaire",NA
+"262","MCQ240CC","Age when uterine cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"263","MCQ240CC","Age when uterine cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"264","MCQ240CC","Age when uterine cancer was first diagnosed","17-77","17-77 years old","Questionnaire",NA
+"265","MCQ240CC","Age when uterine cancer was first diagnosed","17-84","17-84 years old","Questionnaire",NA
+"266","MCQ240CC","Age when uterine cancer was first diagnosed","20-72","20-72 years old","Questionnaire",NA
+"267","MCQ240CC","Age when uterine cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"268","MCQ240CC","Age when uterine cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"269","MCQ240CC","Age when uterine cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"270","MCQ240D","Age when brain cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"271","MCQ240D","Age when brain cancer was first diagnosed","17-73","17-73 years old","Questionnaire",NA
+"272","MCQ240D","Age when brain cancer was first diagnosed","17-75","17-75 years old","Questionnaire",NA
+"273","MCQ240D","Age when brain cancer was first diagnosed","30-65","30-65 years old","Questionnaire",NA
+"274","MCQ240D","Age when brain cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"275","MCQ240D","Age when brain cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"276","MCQ240D","Age when brain cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"277","MCQ240D","Age when brain cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"278","MCQ240DD","Age when some other type of cancer was first diagnosed","22-76","22-76 years old","Questionnaire",NA
+"279","MCQ240DD","Age when some other type of cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"280","MCQ240DD","Age when some other type of cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"281","MCQ240DD","Age when some other type of cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"282","MCQ240DD","Age when some other type of cancer was first diagnosed","17-77","17-77 years old","Questionnaire",NA
+"283","MCQ240DD","Age when some other type of cancer was first diagnosed","17-78","17-78 years old","Questionnaire",NA
+"284","MCQ240DD","Age when some other type of cancer was first diagnosed","17-83","17-83 years old","Questionnaire",NA
+"285","MCQ240DD","Age when some other type of cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"286","MCQ240DD","Age when some other type of cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"287","MCQ240DK","Age when cancer was first diagnosed","20-80","20-80 years old","Questionnaire",NA
+"288","MCQ240DK","Age when cancer was first diagnosed","23-47","23-47 years old","Questionnaire",NA
+"289","MCQ240DK","Age when cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"290","MCQ240DK","Age when cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"291","MCQ240DK","Age when cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"292","MCQ240DK","Age when cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"293","MCQ240E","Age when breast cancer was first diagnosed","18-79","18-79 years old","Questionnaire",NA
+"294","MCQ240E","Age when breast cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"295","MCQ240E","Age when breast cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"296","MCQ240E","Age when breast cancer was first diagnosed","17-78","17-78 years old","Questionnaire",NA
+"297","MCQ240E","Age when breast cancer was first diagnosed","17-79","17-79 years old","Questionnaire",NA
+"298","MCQ240E","Age when breast cancer was first diagnosed","17-84","17-84 years old","Questionnaire",NA
+"299","MCQ240E","Age when breast cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"300","MCQ240E","Age when breast cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"301","MCQ240E","Age when breast cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"302","MCQ240F","Age when cervical cancer was first diagnosed","19-64","19-64 years old","Questionnaire",NA
+"303","MCQ240F","Age when cervical cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"304","MCQ240F","Age when cervical cancer was first diagnosed","17-65","17-65 years old","Questionnaire",NA
+"305","MCQ240F","Age when cervical cancer was first diagnosed","17-73","17-73 years old","Questionnaire",NA
+"306","MCQ240F","Age when cervical cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"307","MCQ240F","Age when cervical cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"308","MCQ240F","Age when cervical cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"309","MCQ240F","Age when cervical cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"310","MCQ240G","Age when colon cancer was first diagnosed","20-78","20-78 years old","Questionnaire",NA
+"311","MCQ240G","Age when colon cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"312","MCQ240G","Age when colon cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"313","MCQ240G","Age when colon cancer was first diagnosed","17-79","17-79 years old","Questionnaire",NA
+"314","MCQ240G","Age when colon cancer was first diagnosed","17-84","17-84 years old","Questionnaire",NA
+"315","MCQ240G","Age when colon cancer was first diagnosed","21-79","21-79 years old","Questionnaire",NA
+"316","MCQ240G","Age when colon cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"317","MCQ240G","Age when colon cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"318","MCQ240G","Age when colon cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"319","MCQ240L","Age when leukemia was first diagnosed","16","16 years or younger","Questionnaire",NA
+"320","MCQ240L","Age when leukemia was first diagnosed","36-79","36-79 years old","Questionnaire",NA
+"321","MCQ240L","Age when leukemia was first diagnosed","80","80 years or older","Questionnaire",NA
+"322","MCQ240L","Age when leukemia was first diagnosed","17-70","17-70 years old","Questionnaire",NA
+"323","MCQ240L","Age when leukemia was first diagnosed","17-75","17-75 years old","Questionnaire",NA
+"324","MCQ240L","Age when leukemia was first diagnosed","28-84","28-84 years old","Questionnaire",NA
+"325","MCQ240L","Age when leukemia was first diagnosed","85","85 years or older","Questionnaire",NA
+"326","MCQ240L","Age when leukemia was first diagnosed","99999","Don't know","Questionnaire",NA
+"327","MCQ240L","Age when leukemia was first diagnosed","77777","Refused","Questionnaire",NA
+"328","MCQ240N","Age when lung cancer was first diagnosed","39-77","39-77 years old","Questionnaire",NA
+"329","MCQ240N","Age when lung cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"330","MCQ240N","Age when lung cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"331","MCQ240N","Age when lung cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"332","MCQ240N","Age when lung cancer was first diagnosed","17-76","17-76 years old","Questionnaire",NA
+"333","MCQ240N","Age when lung cancer was first diagnosed","17-84","17-84 years old","Questionnaire",NA
+"334","MCQ240N","Age when lung cancer was first diagnosed","29-79","29-79 years old","Questionnaire",NA
+"335","MCQ240N","Age when lung cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"336","MCQ240N","Age when lung cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"337","MCQ240O","Age when lymphoma or Hodgkin's Disease was first diagnosed","17-71","17-71 years old","Questionnaire",NA
+"338","MCQ240O","Age when lymphoma or Hodgkin's Disease was first diagnosed","16","16 years or younger","Questionnaire",NA
+"339","MCQ240O","Age when lymphoma or Hodgkin's Disease was first diagnosed","17-76","17-76 years old","Questionnaire",NA
+"340","MCQ240O","Age when lymphoma or Hodgkin's Disease was first diagnosed","17-80","17-80 years old","Questionnaire",NA
+"341","MCQ240O","Age when lymphoma or Hodgkin's Disease was first diagnosed","19-79","19-79 years old","Questionnaire",NA
+"342","MCQ240O","Age when lymphoma or Hodgkin's Disease was first diagnosed","80","80 years or older","Questionnaire",NA
+"343","MCQ240O","Age when lymphoma or Hodgkin's Disease was first diagnosed","85","85 years or older","Questionnaire",NA
+"344","MCQ240O","Age when lymphoma or Hodgkin's Disease was first diagnosed","99999","Don't know","Questionnaire",NA
+"345","MCQ240O","Age when lymphoma or Hodgkin's Disease was first diagnosed","77777","Refused","Questionnaire",NA
+"346","MCQ240P","Age when melanoma was first diagnosed","22-79","22-79 years old","Questionnaire",NA
+"347","MCQ240P","Age when melanoma was first diagnosed","80","80 years or older","Questionnaire",NA
+"348","MCQ240P","Age when melanoma was first diagnosed","16","16 years or younger","Questionnaire",NA
+"349","MCQ240P","Age when melanoma was first diagnosed","17-78","17-78 years old","Questionnaire",NA
+"350","MCQ240P","Age when melanoma was first diagnosed","17-79","17-79 years old","Questionnaire",NA
+"351","MCQ240P","Age when melanoma was first diagnosed","17-83","17-83 years old","Questionnaire",NA
+"352","MCQ240P","Age when melanoma was first diagnosed","85","85 years or older","Questionnaire",NA
+"353","MCQ240P","Age when melanoma was first diagnosed","99999","Don't know","Questionnaire",NA
+"354","MCQ240P","Age when melanoma was first diagnosed","77777","Refused","Questionnaire",NA
+"355","MCQ240Q","Age when mouth, tongue, or lip cancer was first diagnosed","45-76","45-76 years old","Questionnaire",NA
+"356","MCQ240Q","Age when mouth, tongue, or lip cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"357","MCQ240Q","Age when mouth, tongue, or lip cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"358","MCQ240Q","Age when mouth, tongue, or lip cancer was first diagnosed","17-79","17-79 years old","Questionnaire",NA
+"359","MCQ240Q","Age when mouth, tongue, or lip cancer was first diagnosed","27-70","27-70 years old","Questionnaire",NA
+"360","MCQ240Q","Age when mouth, tongue, or lip cancer was first diagnosed","30-70","30-70 years old","Questionnaire",NA
+"361","MCQ240Q","Age when mouth, tongue, or lip cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"362","MCQ240Q","Age when mouth, tongue, or lip cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"363","MCQ240Q","Age when mouth, tongue, or lip cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"364","MCQ240U","Age when prostate cancer was first diagnosed","45-79","45-79 years old","Questionnaire",NA
+"365","MCQ240U","Age when prostate cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"366","MCQ240U","Age when prostate cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"367","MCQ240U","Age when prostate cancer was first diagnosed","17-79","17-79 years old","Questionnaire",NA
+"368","MCQ240U","Age when prostate cancer was first diagnosed","17-84","17-84 years old","Questionnaire",NA
+"369","MCQ240U","Age when prostate cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"370","MCQ240U","Age when prostate cancer was first diagnosed","32-79","32-79 years old","Questionnaire",NA
+"371","MCQ240U","Age when prostate cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"372","MCQ240U","Age when prostate cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"373","MCQ240W","Age when non-melanoma skin cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"374","MCQ240W","Age when non-melanoma skin cancer was first diagnosed","22-79","22-79 years old","Questionnaire",NA
+"375","MCQ240W","Age when non-melanoma skin cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"376","MCQ240W","Age when non-melanoma skin cancer was first diagnosed","17-78","17-78 years old","Questionnaire",NA
+"377","MCQ240W","Age when non-melanoma skin cancer was first diagnosed","17-84","17-84 years old","Questionnaire",NA
+"378","MCQ240W","Age when non-melanoma skin cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"379","MCQ240W","Age when non-melanoma skin cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"380","MCQ240W","Age when non-melanoma skin cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"381","MCQ240X","Age when the unknown kind of skin cancer was first diagnosed","27-76","27-76 years old","Questionnaire",NA
+"382","MCQ240X","Age when the unknown kind of skin cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"383","MCQ240X","Age when the unknown kind of skin cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"384","MCQ240X","Age when the unknown kind of skin cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"385","MCQ240X","Age when the unknown kind of skin cancer was first diagnosed","17-79","17-79 years old","Questionnaire",NA
+"386","MCQ240X","Age when the unknown kind of skin cancer was first diagnosed","17-84","17-84 years old","Questionnaire",NA
+"387","MCQ240X","Age when the unknown kind of skin cancer was first diagnosed","18-79","18-79 years old","Questionnaire",NA
+"388","MCQ240X","Age when the unknown kind of skin cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"389","MCQ240X","Age when the unknown kind of skin cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"390","MCQ240Z","Age when stomach cancer was first diagnosed","40-72","40-72 years old","Questionnaire",NA
+"391","MCQ240Z","Age when stomach cancer was first diagnosed","16","16 years or younger","Questionnaire",NA
+"392","MCQ240Z","Age when stomach cancer was first diagnosed","17-79","17-79 years old","Questionnaire",NA
+"393","MCQ240Z","Age when stomach cancer was first diagnosed","22-82","22-82 years old","Questionnaire",NA
+"394","MCQ240Z","Age when stomach cancer was first diagnosed","32-76","32-76 years old","Questionnaire",NA
+"395","MCQ240Z","Age when stomach cancer was first diagnosed","80","80 years or older","Questionnaire",NA
+"396","MCQ240Z","Age when stomach cancer was first diagnosed","85","85 years or older","Questionnaire",NA
+"397","MCQ240Z","Age when stomach cancer was first diagnosed","99999","Don't know","Questionnaire",NA
+"398","MCQ240Z","Age when stomach cancer was first diagnosed","77777","Refused","Questionnaire",NA
+"399","MCQ280","About how old was she when she fractured her hip (the first time)?","1-101","1-101 years old","Questionnaire",NA
+"400","MCQ280","About how old was she when she fractured her hip (the first time)?","555","50 +","Questionnaire",NA
+"401","MCQ280","About how old was she when she fractured her hip (the first time)?","9-107","9-107 years old","Questionnaire",NA
+"402","MCQ280","About how old was she when she fractured her hip (the first time)?","99999","Don't know","Questionnaire",NA
+"403","MCQ280","About how old was she when she fractured her hip (the first time)?","77777","Refused","Questionnaire",NA
+"404","MCQ280","About how old was she when she fractured her hip (the first time)?","444","Under 50","Questionnaire",NA
+"405","MCQ320","How old {were you/was SP} when {you/he} first had {your/his} PSA test?","16","16 years or younger","Questionnaire",NA
+"406","MCQ320","How old {were you/was SP} when {you/he} first had {your/his} PSA test?","17-79","17-79 years old","Questionnaire",NA
+"407","MCQ320","How old {were you/was SP} when {you/he} first had {your/his} PSA test?","17-85","17-85 years old","Questionnaire",NA
+"408","MCQ320","How old {were you/was SP} when {you/he} first had {your/his} PSA test?","80","80 years or older","Questionnaire",NA
+"409","MCQ320","How old {were you/was SP} when {you/he} first had {your/his} PSA test?","999","Don't know","Questionnaire",NA
+"410","MCQ320","How old {were you/was SP} when {you/he} first had {your/his} PSA test?","777","Refused","Questionnaire",NA
+"411","MCQ570","How old {were you/was SP} when {you /s/he} first had gallbladder surgery?","11-99","11-99 years old","Questionnaire",NA
+"412","MCQ570","How old {were you/was SP} when {you /s/he} first had gallbladder surgery?","15-79","15-79 years old","Questionnaire",NA
+"413","MCQ570","How old {were you/was SP} when {you /s/he} first had gallbladder surgery?","20-87","20-87 years old","Questionnaire",NA
+"414","MCQ570","How old {were you/was SP} when {you /s/he} first had gallbladder surgery?","80","80 years or older","Questionnaire",NA
+"415","MCQ570","How old {were you/was SP} when {you /s/he} first had gallbladder surgery?","90","90 + years","Questionnaire",NA
+"416","MCQ570","How old {were you/was SP} when {you /s/he} first had gallbladder surgery?","99999","Don't know","Questionnaire",NA
+"417","MCQ570","How old {were you/was SP} when {you /s/he} first had gallbladder surgery?","77777","Refused","Questionnaire",NA
+"418","PAD120","[Over the past 30 days], how often did {you/SP} do these tasks in or around {your/his/her} home or yard, that is tasks requiring at least moderate effort? [Such as raking leaves, mowing the lawn or heavy cleaning.]","1-95","1-95 times","Questionnaire",NA
+"419","PAD120","[Over the past 30 days], how often did {you/SP} do these tasks in or around {your/his/her} home or yard, that is tasks requiring at least moderate effort? [Such as raking leaves, mowing the lawn or heavy cleaning.]","1-99","1-99 times","Questionnaire",NA
+"420","PAD120","[Over the past 30 days], how often did {you/SP} do these tasks in or around {your/his/her} home or yard, that is tasks requiring at least moderate effort? [Such as raking leaves, mowing the lawn or heavy cleaning.]","100","100 +","Questionnaire",NA
+"421","PAD120","[Over the past 30 days], how often did {you/SP} do these tasks in or around {your/his/her} home or yard, that is tasks requiring at least moderate effort? [Such as raking leaves, mowing the lawn or heavy cleaning.]","99999","Don't know","Questionnaire",NA
+"422","PAD120","[Over the past 30 days], how often did {you/SP} do these tasks in or around {your/his/her} home or yard, that is tasks requiring at least moderate effort? [Such as raking leaves, mowing the lawn or heavy cleaning.]","77777","Refused","Questionnaire",NA
+"423","PAD460","[Over the past 30 days], how often did {you/SP} do these physical activities? [Activities designed to strengthen {your/his/her} muscles such as lifting weights, push-ups or sit-ups.]","1-91","1-91 times","Questionnaire",NA
+"424","PAD460","[Over the past 30 days], how often did {you/SP} do these physical activities? [Activities designed to strengthen {your/his/her} muscles such as lifting weights, push-ups or sit-ups.]","1-99","1-99 times","Questionnaire",NA
+"425","PAD460","[Over the past 30 days], how often did {you/SP} do these physical activities? [Activities designed to strengthen {your/his/her} muscles such as lifting weights, push-ups or sit-ups.]","100","100 +","Questionnaire",NA
+"426","PAD460","[Over the past 30 days], how often did {you/SP} do these physical activities? [Activities designed to strengthen {your/his/her} muscles such as lifting weights, push-ups or sit-ups.]","999","Don't know","Questionnaire",NA
+"427","PAD460","[Over the past 30 days], how often did {you/SP} do these physical activities? [Activities designed to strengthen {your/his/her} muscles such as lifting weights, push-ups or sit-ups.]","777","Refused","Questionnaire",NA
+"428","PAQ050Q","[Over the past 30 days], how often did {you/SP} do this? [Walk or bicycle as part of getting to and from work, or school, or to do errands.] PROBE: How many times per day, per week, or per month did {you/s/he} do these activities?","1-91","1-91 times","Questionnaire",NA
+"429","PAQ050Q","[Over the past 30 days], how often did {you/SP} do this? [Walk or bicycle as part of getting to and from work, or school, or to do errands.] PROBE: How many times per day, per week, or per month did {you/s/he} do these activities?","1-99","1-99 times","Questionnaire",NA
+"430","PAQ050Q","[Over the past 30 days], how often did {you/SP} do this? [Walk or bicycle as part of getting to and from work, or school, or to do errands.] PROBE: How many times per day, per week, or per month did {you/s/he} do these activities?","100","100 +","Questionnaire",NA
+"431","PAQ050Q","[Over the past 30 days], how often did {you/SP} do this? [Walk or bicycle as part of getting to and from work, or school, or to do errands.] PROBE: How many times per day, per week, or per month did {you/s/he} do these activities?","99999","Don't know","Questionnaire",NA
+"432","PAQ050Q","[Over the past 30 days], how often did {you/SP} do this? [Walk or bicycle as part of getting to and from work, or school, or to do errands.] PROBE: How many times per day, per week, or per month did {you/s/he} do these activities?","77777","Refused","Questionnaire",NA
+"433","DID040","Age when first told you had diabetes","80","80 years or older","Questionnaire",NA
+"434","DID040","Age when first told you had diabetes","85","85 years or older","Questionnaire",NA
+"435","DID040","Age when first told you had diabetes","666","Less than 1 year","Questionnaire",NA
+"436","DID040","Age when first told you had diabetes","777","Refused","Questionnaire",NA
+"437","DID040","Age when first told you had diabetes","999","Don't know","Questionnaire",NA
+"438","DID040","Age when first told you had diabetes","1-79","1-79 years old","Questionnaire",NA
+"439","DID040","Age when first told you had diabetes","1-82","1-82 years old","Questionnaire",NA
+"440","DID040","Age when first told you had diabetes","2-78","2-78 years old","Questionnaire",NA
+"441","DID040","Age when first told you had diabetes","2-79","2-79 years old","Questionnaire",NA
+"442","DID040","Age when first told you had diabetes","3-78","3-78 years old","Questionnaire",NA
+"443","DID040","Age when first told you had diabetes","1-84","1-84 years old","Questionnaire",NA
+"444","DID040","Age when first told you had diabetes","1-88","1-88 years old","Questionnaire",NA
+"445","DID040","Age when first told you had diabetes","90","90 years or older","Questionnaire",NA
+"446","DID040","Age when first told you had diabetes","1-87","1-87 years old","Questionnaire",NA
+"447","DIQ060","How long {have you/has SP} been taking insulin?","777","Refused","Questionnaire",NA
+"448","DIQ060","How long {have you/has SP} been taking insulin?","999","Don't know","Questionnaire",NA
+"449","DIQ060","How long {have you/has SP} been taking insulin?","1-672","1-672 months","Questionnaire",NA
+"450","DIQ060","How long {have you/has SP} been taking insulin?","666","Less than 1 month","Questionnaire",NA
+"451","DIQ060","How long {have you/has SP} been taking insulin?","1-59","1-59 units of time","Questionnaire",NA
+"452","DIQ060","How long {have you/has SP} been taking insulin?","1-55","1-55 units of time","Questionnaire",NA
+"453","DIQ060","How long {have you/has SP} been taking insulin?","1-46","1-46 units of time","Questionnaire",NA
+"454","DIQ060","How long {have you/has SP} been taking insulin?","1-56","1-56 units of time","Questionnaire",NA
+"455","DIQ060","How long {have you/has SP} been taking insulin?","1-40","1-40 units of time","Questionnaire",NA
+"456","DIQ060","How long {have you/has SP} been taking insulin?","1-74","1-74 units of time","Questionnaire",NA
+"457","DIQ060","How long {have you/has SP} been taking insulin?","1-64","1-64 units of time","Questionnaire",NA
+"458","DIQ060","How long {have you/has SP} been taking insulin?","1-42","1-42 units of time","Questionnaire",NA
+"459","DIQ060","How long {have you/has SP} been taking insulin?","1-47","1-47 units of time","Questionnaire",NA
+"460","DIQ060","How long {have you/has SP} been taking insulin?","1-49","1-49 units of time","Questionnaire",NA
+"461","DIQ360","When was the last time you had pupils dilated for an eye exam?","1","Less than 1 month","Questionnaire",NA
+"462","DIQ360","When was the last time you had pupils dilated for an eye exam?","2","1-12 months","Questionnaire",NA
+"463","DIQ360","When was the last time you had pupils dilated for an eye exam?","3","13-24 months","Questionnaire",NA
+"464","DIQ360","When was the last time you had pupils dilated for an eye exam?","4","Greater than 2 years","Questionnaire",NA
+"465","DIQ360","When was the last time you had pupils dilated for an eye exam?","5","Never","Questionnaire",NA
+"466","DIQ360","When was the last time you had pupils dilated for an eye exam?","9","Don't know","Questionnaire",NA
+"467","DIQ360","When was the last time you had pupils dilated for an eye exam?","7","Refused","Questionnaire",NA
+"468","BPD035","Age when first told that {you/he/she} had hypertension or high blood pressure?","80","80 years or older","Questionnaire",NA
+"469","BPD035","Age when first told that {you/he/she} had hypertension or high blood pressure?","777","Refused","Questionnaire",NA
+"470","BPD035","Age when first told that {you/he/she} had hypertension or high blood pressure?","999","Don't know","Questionnaire",NA
+"471","BPD035","Age when first told that {you/he/she} had hypertension or high blood pressure?","12","12 years or younger","Questionnaire",NA
+"472","BPD035","Age when first told that {you/he/she} had hypertension or high blood pressure?","13-79","13-79 years","Questionnaire",NA
+"473","ECD010","Age of biological mother when survey participant was born","14","14 years or younger","Questionnaire",NA
+"474","ECD010","Age of biological mother when survey participant was born","45","45 years or older","Questionnaire",NA
+"475","ECD010","Age of biological mother when survey participant was born","7777","Refused","Questionnaire",NA
+"476","ECD010","Age of biological mother when survey participant was born","9999","Don't know","Questionnaire",NA
+"477","ECD010","Age of biological mother when survey participant was born","15-44","15-44 years","Questionnaire",NA
+"478","ECD070A","Participant's weight at birth (pounds)","3","3 pounds or less","Questionnaire",NA
+"479","ECD070A","Participant's weight at birth (pounds)","11","11 pounds or more","Questionnaire",NA
+"480","ECD070A","Participant's weight at birth (pounds)","4-10","4-10 pounds","Questionnaire",NA
+"481","ECD070A","Participant's weight at birth (pounds)","7777","Refused","Questionnaire",NA
+"482","ECD070A","Participant's weight at birth (pounds)","9999","Don't know","Questionnaire",NA
+"483","ECD070B","Participant's weight at birth (ounces)","0-15","0-15 ounces","Questionnaire",NA
+"484","ECD070B","Participant's weight at birth (ounces)","99","Don't know","Questionnaire",NA
+"485","ECD070B","Participant's weight at birth (ounces)","77","Refused","Questionnaire",NA
+"486","BPQ043C","Ever told to make other dietary changes for hypertension?","1","Yes","Questionnaire",NA
+"487","BPQ043C","Ever told to make other dietary changes for hypertension?","2","No","Questionnaire",NA
+"488","BPQ043C","Ever told to make other dietary changes for hypertension?","9","Don't know","Questionnaire",NA
+"489","BPQ070","About how long has it been since {you/SP} last had {your/his/her} blood cholesterol checked?","1","Less than 1 year ago","Questionnaire",NA
+"490","BPQ070","About how long has it been since {you/SP} last had {your/his/her} blood cholesterol checked?","3","1 year, less than 5 years","Questionnaire",NA
+"491","BPQ070","About how long has it been since {you/SP} last had {your/his/her} blood cholesterol checked?","4","More than 5 years","Questionnaire",NA
+"492","BPQ070","About how long has it been since {you/SP} last had {your/his/her} blood cholesterol checked?","5","Never","Questionnaire",NA
+"493","BPQ070","About how long has it been since {you/SP} last had {your/his/her} blood cholesterol checked?","7","Refused","Questionnaire",NA
+"494","BPQ070","About how long has it been since {you/SP} last had {your/his/her} blood cholesterol checked?","9","Don't know","Questionnaire",NA
+"495","RHD043","Reason that you have not had regular periods in the past 12 months?","1","Pregnancy","Questionnaire",NA
+"496","RHD043","Reason that you have not had regular periods in the past 12 months?","2","Breast feeding","Questionnaire",NA
+"497","RHD043","Reason that you have not had regular periods in the past 12 months?","4","Periods usually irregular","Questionnaire",NA
+"498","RHD043","Reason that you have not had regular periods in the past 12 months?","7","Menopause/Hysterectomy/Change of life","Questionnaire",NA
+"499","RHD043","Reason that you have not had regular periods in the past 12 months?","8","Medical conditions-treatments","Questionnaire",NA
+"500","RHD043","Reason that you have not had regular periods in the past 12 months?","77","Refused","Questionnaire",NA
+"501","RHD043","Reason that you have not had regular periods in the past 12 months?","99","Don't know","Questionnaire",NA
+"502","RHD043","Reason that you have not had regular periods in the past 12 months?","9","Other","Questionnaire",NA
+"503","RHD180","Age at the time of your first live birth","15-44","15-44 years","Questionnaire",NA
+"504","RHD180","Age at the time of your first live birth","14","14 years or under","Questionnaire",NA
+"505","RHD180","Age at the time of your first live birth","45","45 years or older","Questionnaire",NA
+"506","RHD180","Age at the time of your first live birth","999","Don't know","Questionnaire",NA
+"507","RHD180","Age at the time of your first live birth","15-41","15-41 years","Questionnaire",NA
+"508","RHD180","Age at the time of your first live birth","777","Refused","Questionnaire",NA
+"509","RHD180","Age at the time of your first live birth","15-39","15-39 years","Questionnaire",NA
+"510","RHD180","Age at the time of your first live birth","14-44","14-44 years","Questionnaire",NA
+"511","RHD180","Age at the time of your first live birth","15-38","15-38 years","Questionnaire",NA
+"512","RHD180","Age at the time of your first live birth","15-42","15-42 years","Questionnaire",NA
+"513","RHD180","Age at the time of your first live birth","15-40","15-40 years","Questionnaire",NA
+"514","RHD180","Age at the time of your first live birth","15-43","15-43 years","Questionnaire",NA
+"515","RHD190","Age at the time of your last live birth","14","14 years or under","Questionnaire",NA
+"516","RHD190","Age at the time of your last live birth","45","45 years or older","Questionnaire",NA
+"517","RHD190","Age at the time of your last live birth","999","Don't know","Questionnaire",NA
+"518","RHD190","Age at the time of your last live birth","15-44","15-44 years","Questionnaire",NA
+"519","RHD190","Age at the time of your last live birth","777","Refused","Questionnaire",NA
+"520","RHQ010","Age when first menstrual period occurred","20","20 years or older","Questionnaire",NA
+"521","RHQ010","Age when first menstrual period occurred","999","Don't know","Questionnaire",NA
+"522","RHQ010","Age when first menstrual period occurred","0-19","0-19 year","Questionnaire",NA
+"523","RHQ010","Age when first menstrual period occurred","777","Refused","Questionnaire",NA
+"524","RHQ010","Age when first menstrual period occurred","6-19","6-19 years","Questionnaire",NA
+"525","RHQ010","Age when first menstrual period occurred","7-19","7-19 years","Questionnaire",NA
+"526","RHQ060","Age at last menstrual period","19","19 years or under","Questionnaire",NA
+"527","RHQ060","Age at last menstrual period","60","60 years or older","Questionnaire",NA
+"528","RHQ060","Age at last menstrual period","999","Don't know","Questionnaire",NA
+"529","RHQ060","Age at last menstrual period","20-59","20-59 years","Questionnaire",NA
+"530","RHQ060","Age at last menstrual period","777","Refused","Questionnaire",NA
+"531","RHQ060","Age at last menstrual period","19","15-19 years","Questionnaire",NA
+"532","RHQ060","Age at last menstrual period","19","12-19 years","Questionnaire",NA
+"533","RHQ070","Age range at last menstrual period","1","Younger than 30","Questionnaire",NA
+"534","RHQ070","Age range at last menstrual period","2","30-39 years","Questionnaire",NA
+"535","RHQ070","Age range at last menstrual period","3","40-44 years","Questionnaire",NA
+"536","RHQ070","Age range at last menstrual period","4","45-49 years","Questionnaire",NA
+"537","RHQ070","Age range at last menstrual period","5","50-54 years","Questionnaire",NA
+"538","RHQ070","Age range at last menstrual period","6","55 years or older","Questionnaire",NA
+"539","RHQ070","Age range at last menstrual period","77","Refused","Questionnaire",NA
+"540","RHQ070","Age range at last menstrual period","99","Don't know","Questionnaire",NA
+"541","RHQ160","How many times have you been pregnant?","11","11 or more","Questionnaire",NA
+"542","RHQ160","How many times have you been pregnant?","77","Refused","Questionnaire",NA
+"543","RHQ160","How many times have you been pregnant?","99","Don't know","Questionnaire",NA
+"544","RHQ160","How many times have you been pregnant?","1-10","1-10 times","Questionnaire",NA
+"545","RHQ163","Age when you were told that you had diabetes while pregnant","15-44","15-44 years","Questionnaire",NA
+"546","RHQ163","Age when you were told that you had diabetes while pregnant","45","45 years or older","Questionnaire",NA
+"547","RHQ163","Age when you were told that you had diabetes while pregnant","14","14 years or under","Questionnaire",NA
+"548","RHQ163","Age when you were told that you had diabetes while pregnant","77","Refused","Questionnaire",NA
+"549","RHQ163","Age when you were told that you had diabetes while pregnant","99","Don't know","Questionnaire",NA
+"550","RHQ163","Age when you were told that you had diabetes while pregnant","16-44","16-44 years","Questionnaire",NA
+"551","RHQ166","Number of vaginal deliveries","0-10","0-10 years","Questionnaire",NA
+"552","RHQ166","Number of vaginal deliveries","11","11 or more","Questionnaire",NA
+"553","RHQ166","Number of vaginal deliveries","77","Refused","Questionnaire",NA
+"554","RHQ166","Number of vaginal deliveries","99","Don't know","Questionnaire",NA
+"555","RHQ171","Number of deliveries result in live birth","11","11 or More","Questionnaire",NA
+"556","RHQ171","Number of deliveries result in live birth","77","Refused","Questionnaire",NA
+"557","RHQ171","Number of deliveries result in live birth","99","Don't know","Questionnaire",NA
+"558","RHQ171","Number of deliveries result in live birth","0-10","0-10 deliveries","Questionnaire",NA
+"559","RHQ291","Age when you had hysterectomy","777","Refused","Questionnaire",NA
+"560","RHQ291","Age when you had hysterectomy","999","Don't know","Questionnaire",NA
+"561","RHQ291","Age when you had hysterectomy","19","19 years or under","Questionnaire",NA
+"562","RHQ291","Age when you had hysterectomy","60","60 years or older","Questionnaire",NA
+"563","RHQ291","Age when you had hysterectomy","21-59","21-59 years","Questionnaire",NA
+"564","RHQ291","Age when you had hysterectomy","20-59","20-59 years","Questionnaire",NA
+"565","RHQ310","Were both ovaries removed or only one?","1","One","Questionnaire",NA
+"566","RHQ310","Were both ovaries removed or only one?","2","Both","Questionnaire",NA
+"567","RHQ310","Were both ovaries removed or only one?","9","Don't know","Questionnaire",NA
+"568","RHQ310","Were both ovaries removed or only one?","7","Refused","Questionnaire",NA
+"569","RHQ332","Age when both ovaries removed","19","19 years or under","Questionnaire",NA
+"570","RHQ332","Age when both ovaries removed","60","60 years or older","Questionnaire",NA
+"571","RHQ332","Age when both ovaries removed","777","Refused","Questionnaire",NA
+"572","RHQ332","Age when both ovaries removed","999","Don't know","Questionnaire",NA
+"573","RHQ332","Age when both ovaries removed","20-59","20-59 years","Questionnaire",NA
+"574","RHQ332","Age when both ovaries removed","21-59","21-59 years","Questionnaire",NA
+"575","RHQ332","Age when both ovaries removed","22-59","22-59 years","Questionnaire",NA
+"576","RHQ332","Age when both ovaries removed","24-59","24-59 years","Questionnaire",NA
+"577","RHQ542B","Hormone patches used","11","Patches","Questionnaire",NA
+"578","RHQ542C","Hormone cream/suppository/injection used","12","Cream/suppository/injection","Questionnaire",NA
+"579","RHQ560Q","How long have you been taken estrogen-only pills?","1-50","1-50 years","Questionnaire",NA
+"580","RHQ560Q","How long have you been taken estrogen-only pills?","66","Less than 1 year","Questionnaire",NA
+"581","RHQ560Q","How long have you been taken estrogen-only pills?","99","Don't know","Questionnaire",NA
+"582","RHQ560Q","How long have you been taken estrogen-only pills?","1-49","1-49 years or months","Questionnaire",NA
+"583","RHQ560Q","How long have you been taken estrogen-only pills?","77","Refused","Questionnaire",NA
+"584","RHQ560Q","How long have you been taken estrogen-only pills?","1-52","1-52 years or months","Questionnaire",NA
+"585","RHQ560Q","How long have you been taken estrogen-only pills?","1-57","1-57 years or months","Questionnaire",NA
+"586","RHQ560Q","How long have you been taken estrogen-only pills?","1-55","1-55 years or months","Questionnaire",NA
+"587","RHQ560Q","How long have you been taken estrogen-only pills?","1-42","1-42 years or months","Questionnaire",NA
+"588","RHQ560Q","How long have you been taken estrogen-only pills?","1-53","1-53 years or months","Questionnaire",NA
+"589","RHQ560Q","How long have you been taken estrogen-only pills?","1-44","1-44 years or months","Questionnaire",NA
+"590","RHQ560Q","How long have you been taken estrogen-only pills?","1-48","1-48 years or months","Questionnaire",NA
+"591","RHQ560Q","How long have you been taken estrogen-only pills?","1-50","1-50 years or months","Questionnaire",NA
+"592","RHQ560Q","How long have you been taken estrogen-only pills?","1-34","1-34 years or months","Questionnaire",NA
+"593","VNRHQ51","How many years or months ago was {your/her} last period?","1","Having it now","Questionnaire",NA
+"594","VNRHQ51","How many years or months ago was {your/her} last period?","2","Less than 2 months ago","Questionnaire",NA
+"595","VNRHQ51","How many years or months ago was {your/her} last period?","3","More than 2 months","Questionnaire",NA
+"596","VNRHQ51","How many years or months ago was {your/her} last period?","77","Refused","Questionnaire",NA
+"597","VNRHQ51","How many years or months ago was {your/her} last period?","99","Don't know","Questionnaire",NA
+"598","BMIWAIST","Waist Circumference Comment","1","Could not obtain","Response",NA
+"599",NA,NA,"1","Breakfast","Dietary","DR1.030Z"
+"600",NA,NA,"2","Brunch","Dietary","DR1.030Z"
+"601",NA,NA,"3","Lunch","Dietary","DR1.030Z"
+"602",NA,NA,"4","Snack/beverage","Dietary","DR1.030Z"
+"603",NA,NA,"5","Dinner/supper","Dietary","DR1.030Z"
+"604",NA,NA,"6","Infant feeding","Dietary","DR1.030Z"
+"605",NA,NA,"7","Extended consumption","Dietary","DR1.030Z"
+"606",NA,NA,"8","Other","Dietary","DR1.030Z"
+"607",NA,NA,"9","Desayuno (Spanish)","Dietary","DR1.030Z"
+"608",NA,NA,"10","Almuerzo (Spanish)","Dietary","DR1.030Z"
+"609",NA,NA,"11","Comida (Spanish)","Dietary","DR1.030Z"
+"610",NA,NA,"12","Merienda (Spanish)","Dietary","DR1.030Z"
+"611",NA,NA,"13","Cena (Spanish)","Dietary","DR1.030Z"
+"612",NA,NA,"14","Entre comida/bebida (Spanish)","Dietary","DR1.030Z"
+"613",NA,NA,"15","Bocadillo (Spanish)","Dietary","DR1.030Z"
+"614",NA,NA,"16","Botana (Spanish)","Dietary","DR1.030Z"
+"615",NA,NA,"99","Don't know","Dietary","DR1.030Z"
+"616",NA,NA,"2","Lunch","Dietary","DR1.030Z"
+"617",NA,NA,"3","Dinner/supper","Dietary","DR1.030Z"
+"618",NA,NA,"5","Brunch","Dietary","DR1.030Z"
+"619",NA,NA,"6","Snack/beverage","Dietary","DR1.030Z"
+"620",NA,NA,"8","Infant feeding","Dietary","DR1.030Z"
+"621",NA,NA,"9","Extended consumption","Dietary","DR1.030Z"
+"622",NA,NA,"10","Desayano (Spanish)","Dietary","DR1.030Z"
+"623",NA,NA,"11","Almuerzo (Spanish)","Dietary","DR1.030Z"
+"624",NA,NA,"12","Comida (Spanish)","Dietary","DR1.030Z"
+"625",NA,NA,"13","Merienda (Spanish)","Dietary","DR1.030Z"
+"626",NA,NA,"14","Cena (Spanish)","Dietary","DR1.030Z"
+"627",NA,NA,"15","Entre comida/bebida/tentempie (Spanish)","Dietary","DR1.030Z"
+"628",NA,NA,"17","Bocadillo (Spanish)","Dietary","DR1.030Z"
+"629",NA,NA,"91","Other","Dietary","DR1.030Z"
+"630",NA,NA,"3","Dinner","Dietary","DR1.030Z"
+"631",NA,NA,"4","Supper","Dietary","DR1.030Z"
+"632",NA,NA,"6","Snack","Dietary","DR1.030Z"
+"633",NA,NA,"7","Drink","Dietary","DR1.030Z"
+"634",NA,NA,"10","Desayano (breakfast)","Dietary","DR1.030Z"
+"635",NA,NA,"11","Almuerzo (breakfast)","Dietary","DR1.030Z"
+"636",NA,NA,"12","Comida (lunch)","Dietary","DR1.030Z"
+"637",NA,NA,"13","Merienda (snack)","Dietary","DR1.030Z"
+"638",NA,NA,"14","Cena (dinner)","Dietary","DR1.030Z"
+"639",NA,NA,"15","Entre comida (snack)","Dietary","DR1.030Z"
+"640",NA,NA,"16","Botana (snack)","Dietary","DR1.030Z"
+"641",NA,NA,"17","Bocadillo (snack)","Dietary","DR1.030Z"
+"642",NA,NA,"18","Tentempie (snack)","Dietary","DR1.030Z"
+"643",NA,NA,"19","Bebida (drink)","Dietary","DR1.030Z"
+"644",NA,NA,"0","Non-combination food","Dietary","DR1CCMTX"
+"645",NA,NA,"90","Other mixtures","Dietary","DR1CCMTX"
+"646",NA,NA,"9","Dried beans and vegetable w/ additions","Dietary","DR1CCMTX"
+"647",NA,NA,"1","Beverage w/ additions","Dietary","DR1CCMTX"
+"648",NA,NA,"3","Bread/baked products w/ additions","Dietary","DR1CCMTX"
+"649",NA,NA,"2","Cereal w/ additions","Dietary","DR1CCMTX"
+"650",NA,NA,"14","Chips w/ additions","Dietary","DR1CCMTX"
+"651",NA,NA,"12","Meat, poultry, fish","Dietary","DR1CCMTX"
+"652",NA,NA,"7","Frozen meals","Dietary","DR1CCMTX"
+"653",NA,NA,"10","Fruit w/ additions","Dietary","DR1CCMTX"
+"654",NA,NA,"4","Salad","Dietary","DR1CCMTX"
+"655",NA,NA,"5","Sandwiches","Dietary","DR1CCMTX"
+"656",NA,NA,"6","Soup","Dietary","DR1CCMTX"
+"657",NA,NA,"11","Tortilla products","Dietary","DR1CCMTX"
+"658",NA,NA,"1","Beverage w/ adds","Dietary","DR1CCMTX"
+"659",NA,NA,"2","Cereal w/ adds","Dietary","DR1CCMTX"
+"660",NA,NA,"3","Bread/baked products w/ adds","Dietary","DR1CCMTX"
+"661",NA,NA,"8","Ice cream/frozen yogurt w/ additions","Dietary","DR1CCMTX"
+"662",NA,NA,"9","Dried beans and vegetable w/ adds","Dietary","DR1CCMTX"
+"663",NA,NA,"10","Fruit w/ adds","Dietary","DR1CCMTX"
+"664",NA,NA,"11","Tortilla Products","Dietary","DR1CCMTX"
+"665",NA,NA,"13","Lunchables","Dietary","DR1CCMTX"
+"666","DRXDRSTZ","Dietary Recall Status","1","Reliable and met the minimum criteria","Dietary","DR1DRSTZ"
+"667","DRXDRSTZ","Dietary Recall Status","2","Not reliable or not met the minimum criteria","Dietary","DR1DRSTZ"
+"668","DRXDRSTZ","Dietary Recall Status","9","Interview lost due to computer malfunction or file transfer problem","Dietary","DR1DRSTZ"
+"669","DRXDRSTZ","Dietary Recall Status","4","Reported consuming breast-milk","Dietary","DR1DRSTZ"
+"670","DRXDRSTZ","Dietary Recall Status","88","Blank but applicable","Dietary","DR1DRSTZ"
+"671","DRXDRSTZ","Dietary Recall Status","5","Not done","Dietary","DR1DRSTZ"
+"672",NA,NA,"2","No","Dietary","DR1.040Z"
+"673",NA,NA,"1","Yes (home)","Dietary","DR1.040Z"
+"674",NA,NA,"7","Refused","Dietary","DR1.040Z"
+"675",NA,NA,"9","Don't know","Dietary","DR1.040Z"
+"676","DRXTWSZ","Tap Water Source","1","Community supply","Dietary","DR1TWSZ"
+"677","DRXTWSZ","Tap Water Source","91","Other","Dietary","DR1TWSZ"
+"678","DRXTWSZ","Tap Water Source","4","Don't drink tap water","Dietary","DR1TWSZ"
+"679","DRXTWSZ","Tap Water Source","99","Don't know","Dietary","DR1TWSZ"
+"680","DBQ095Z","Type of salt you usually add at table","4","Doesn't use or add salt products at the table","Dietary","DBQ095Z"
+"681","DBQ095Z","Type of salt you usually add at table","1","Ordinary salt [includes regular iodized salt, sea salt and seasoning salts made with regular salt]","Dietary","DBQ095Z"
+"682","DBQ095Z","Type of salt you usually add at table","2","Lite salt","Dietary","DBQ095Z"
+"683","DBQ095Z","Type of salt you usually add at table","3","Salt substitute","Dietary","DBQ095Z"
+"684","DBQ095Z","Type of salt you usually add at table","88","Blank but applicable","Dietary","DBQ095Z"
+"685","DBQ095Z","Type of salt you usually add at table","99","Don't know","Dietary","DBQ095Z"
+"686","DBQ095Z","Type of salt you usually add at table","7","Refused","Dietary","DBQ095Z"
+"687","DBQ095Z","Type of salt you usually add at table","91","Other","Dietary","DBQ095Z"
+"688","DRXHELP","Who helped in responding for this interview","1","SP","Dietary","DR1HELP"
+"689","DRXHELP","Who helped in responding for this interview","4","Parent of SP","Dietary","DR1HELP"
+"690","DRXHELP","Who helped in responding for this interview","5","Spouse of SP","Dietary","DR1HELP"
+"691","DRXHELP","Who helped in responding for this interview","6","Child of SP","Dietary","DR1HELP"
+"692","DRXHELP","Who helped in responding for this interview","7","Grandparent of SP","Dietary","DR1HELP"
+"693","DRXHELP","Who helped in responding for this interview","8","Friend, Partner, Non Relative","Dietary","DR1HELP"
+"694","DRXHELP","Who helped in responding for this interview","9","Translator, not a HH member","Dietary","DR1HELP"
+"695","DRXHELP","Who helped in responding for this interview","10","Child care provider, Caretaker","Dietary","DR1HELP"
+"696","DRXHELP","Who helped in responding for this interview","11","Other Relative","Dietary","DR1HELP"
+"697","DRXHELP","Who helped in responding for this interview","12","No One","Dietary","DR1HELP"
+"698","DRXHELP","Who helped in responding for this interview","14","Other specify","Dietary","DR1HELP"
+"699","DRXHELP","Who helped in responding for this interview","77","Refused","Dietary","DR1HELP"
+"700","DRXHELP","Who helped in responding for this interview","99","Don't know","Dietary","DR1HELP"
+"701","DRXMRESP","Who was the main respondent for this interview?","1","SP","Dietary","DR1MRESP"
+"702","DRXMRESP","Who was the main respondent for this interview?","97","Proxy","Dietary","DR1MRESP"
+"703","DRXMRESP","Who was the main respondent for this interview?","98","SP and proxy","Dietary","DR1MRESP"
+"704","DRXMRESP","Who was the main respondent for this interview?","88","Blank but applicable","Dietary","DR1MRESP"
+"705","DRXMRESP","Who was the main respondent for this interview?","2","Mother of SP","Dietary","DR1MRESP"
+"706","DRXMRESP","Who was the main respondent for this interview?","3","Father of SP","Dietary","DR1MRESP"
+"707","DRXMRESP","Who was the main respondent for this interview?","5","Spouse of SP","Dietary","DR1MRESP"
+"708","DRXMRESP","Who was the main respondent for this interview?","6","Child of SP","Dietary","DR1MRESP"
+"709","DRXMRESP","Who was the main respondent for this interview?","7","Grandparent of SP","Dietary","DR1MRESP"
+"710","DRXMRESP","Who was the main respondent for this interview?","8","Friend, Partner, Non Relative","Dietary","DR1MRESP"
+"711","DRXMRESP","Who was the main respondent for this interview?","9","Translator, not a HH member","Dietary","DR1MRESP"
+"712","DRXMRESP","Who was the main respondent for this interview?","10","Child care provider, Caretaker","Dietary","DR1MRESP"
+"713","DRXMRESP","Who was the main respondent for this interview?","11","Other Relative","Dietary","DR1MRESP"
+"714","DRXMRESP","Who was the main respondent for this interview?","14","Other specify","Dietary","DR1MRESP"
+"715","DRXMRESP","Who was the main respondent for this interview?","77","Refused","Dietary","DR1MRESP"
+"716","DRXMRESP","Who was the main respondent for this interview?","99","Don't know","Dietary","DR1MRESP"
+"717","DRXTWSZ","Tap Water Source","1","Community supply","Dietary","DR2TWSZ"
+"718","DRXTWSZ","Tap Water Source","91","Other","Dietary","DR2TWSZ"
+"719","DRXTWSZ","Tap Water Source","4","Don't drink tap water","Dietary","DR2TWSZ"
+"720","DRXTWSZ","Tap Water Source","99","Don't know","Dietary","DR2TWSZ"
+"721","DRXHELP","Who helped in responding for this interview","1","SP","Dietary","DR2HELP"
+"722","DRXHELP","Who helped in responding for this interview","4","Parent of SP","Dietary","DR2HELP"
+"723","DRXHELP","Who helped in responding for this interview","5","Spouse of SP","Dietary","DR2HELP"
+"724","DRXHELP","Who helped in responding for this interview","6","Child of SP","Dietary","DR2HELP"
+"725","DRXHELP","Who helped in responding for this interview","7","Grandparent of SP","Dietary","DR2HELP"
+"726","DRXHELP","Who helped in responding for this interview","8","Friend, Partner, Non Relative","Dietary","DR2HELP"
+"727","DRXHELP","Who helped in responding for this interview","9","Translator, not a HH member","Dietary","DR2HELP"
+"728","DRXHELP","Who helped in responding for this interview","10","Child care provider, Caretaker","Dietary","DR2HELP"
+"729","DRXHELP","Who helped in responding for this interview","11","Other Relative","Dietary","DR2HELP"
+"730","DRXHELP","Who helped in responding for this interview","12","No One","Dietary","DR2HELP"
+"731","DRXHELP","Who helped in responding for this interview","14","Other specify","Dietary","DR2HELP"
+"732","DRXHELP","Who helped in responding for this interview","77","Refused","Dietary","DR2HELP"
+"733","DRXHELP","Who helped in responding for this interview","99","Don't know","Dietary","DR2HELP"
+"734","DRXMRESP","Who was the main respondent for this interview?","1","SP","Dietary","DR2MRESP"
+"735","DRXMRESP","Who was the main respondent for this interview?","2","Mother of SP","Dietary","DR2MRESP"
+"736","DRXMRESP","Who was the main respondent for this interview?","3","Father of SP","Dietary","DR2MRESP"
+"737","DRXMRESP","Who was the main respondent for this interview?","5","Spouse of SP","Dietary","DR2MRESP"
+"738","DRXMRESP","Who was the main respondent for this interview?","6","Child of SP","Dietary","DR2MRESP"
+"739","DRXMRESP","Who was the main respondent for this interview?","7","Grandparent of SP","Dietary","DR2MRESP"
+"740","DRXMRESP","Who was the main respondent for this interview?","8","Friend, Partner, Non Relative","Dietary","DR2MRESP"
+"741","DRXMRESP","Who was the main respondent for this interview?","9","Translator, not a HH member","Dietary","DR2MRESP"
+"742","DRXMRESP","Who was the main respondent for this interview?","10","Child care provider, Caretaker","Dietary","DR2MRESP"
+"743","DRXMRESP","Who was the main respondent for this interview?","11","Other Relative","Dietary","DR2MRESP"
+"744","DRXMRESP","Who was the main respondent for this interview?","14","Other specify","Dietary","DR2MRESP"
+"745","DRXMRESP","Who was the main respondent for this interview?","77","Refused","Dietary","DR2MRESP"
+"746","DRXMRESP","Who was the main respondent for this interview?","99","Don't know","Dietary","DR2MRESP"
+"747","DBD100","How often {do you/does SP} add ordinary salt to {your/his/her/SP's} food at the table? Would you say . . .","1","Rarely","Dietary","DBD100"
+"748","DBD100","How often {do you/does SP} add ordinary salt to {your/his/her/SP's} food at the table? Would you say . . .","2","Occasionally","Dietary","DBD100"
+"749","DBD100","How often {do you/does SP} add ordinary salt to {your/his/her/SP's} food at the table? Would you say . . .","3","Very often","Dietary","DBD100"
+"750","DBD100","How often {do you/does SP} add ordinary salt to {your/his/her/SP's} food at the table? Would you say . . .","88","Blank but applicable","Dietary","DBD100"
+"751","DBD100","How often {do you/does SP} add ordinary salt to {your/his/her/SP's} food at the table? Would you say . . .","9","Don't know","Dietary","DBD100"
+"752","DBD100","How often {do you/does SP} add ordinary salt to {your/his/her/SP's} food at the table? Would you say . . .","7","Refused","Dietary","DBD100"

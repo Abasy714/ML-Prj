@@ -1,0 +1,12 @@
+# Raw NHANES data is too large for GitHub; download it from Kaggle (see Dataset/README.md)
+Dataset/archive.zip
+Dataset/archive/*
+!Dataset/archive/dictionary_*.csv
+
+# Created by notebook 1 (33 MB)
+Phase 2/outputs/cohort.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
